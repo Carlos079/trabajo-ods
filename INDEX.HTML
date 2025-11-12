@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>YukTech, SL | Avanzando en los ODS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <style>
+    :root {
+      --primary: #1a5d57;
+      --secondary: #34a853;
+      --accent: #f4a261;
+      --light: #f8f9fa;
+      --dark: #2d3436;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(to bottom, #f0f4f8, #d9e2ec);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    header h1 { font-family: 'Montserrat', sans-serif; font-size: 2.2rem; margin-bottom: 0.5rem; }
+    header p { font-size: 1.1rem; opacity: 0.9; }
+    .container { max-width: 1100px; margin: 2rem auto; padding: 0 1.5rem; }
+    .section { background: white; border-radius: 12px; padding: 2rem; margin-bottom: 2rem; box-shadow: 0 6px 20px rgba(0,0,0,0.08); }
+    h2 {
+      font-family: 'Montserrat', sans-serif;
+      color: var(--primary);
+      border-bottom: 3px solid var(--secondary);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.5rem;
+      font-size: 1.8rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      font-size: 0.95rem;
+    }
+    th {
+      background: var(--primary);
+      color: white;
+      padding: 1rem;
+      text-align: left;
+      font-weight: 600;
+    }
+    td {
+      padding: 1rem;
+      border-bottom: 1px solid #ddd;
+      vertical-align: top;
+    }
+    tr:nth-child(even) { background-color: #f9f9f9; }
+    .ods-icon {
+      display: inline-block;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      text-align: center;
+      line-height: 50px;
+      color: white;
+      font-weight: bold;
+      margin-right: 10px;
+      font-size: 1.1rem;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--secondary);
+      color: white;
+      padding: 0.3rem 0.8rem;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: bold;
+      margin-top: 0.5rem;
+    }
+    .actions {
+      background: #e8f5e8;
+      padding: 1rem;
+      border-left: 5px solid var(--secondary);
+      margin: 1rem 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .conclusion {
+      background: linear-gradient(135deg, var(--secondary), var(--primary));
+      color: white;
+      padding: 2rem;
+      border-radius: 12px;
+      text-align: center;
+      font-size: 1.1rem;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: var(--dark);
+      color: #ccc;
+      font-size: 0.9rem;
+      margin-top: 3rem;
+    }
+    .logo-img {
+      width: 100px;
+      margin: 1rem auto;
+      display: block;
+    }
+    @media (max-width: 768px) {
+      header h1 { font-size: 1.8rem; }
+      table, th, td { font-size: 0.85rem; display: block; }
+      th, td { display: block; width: 100%; }
+      th { background: var(--primary); color: white; }
+      td { border: none; padding-left: 50%; position: relative; }
+      td:before {
+        content: attr(data-label);
+        position: absolute;
+        left: 1rem;
+        width: 45%;
+        font-weight: bold;
+        color: var(--primary);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="https://www.un.org/sustainabledevelopment/wp-content/uploads/2015/08/SDG_Wheel_Transparent_WEB.png" alt="ODS Logo" class="logo-img">
+    <h1>YukTech, SL</h1>
+    <p>Avanzando en los Objetivos de Desarrollo Sostenible</p>
+    <p><strong>UD3 – Actividad: Los ODS en el Desempeño Profesional</strong><br>
+       Docente: Ignacio Salazar Ferrero | Alumno/a: [Tu nombre] | 12 de noviembre de 2025</p>
+  </header>
+
+  <div class="container">
+
+    <!-- Introducción -->
+    <div class="section">
+      <h2>Introducción</h2>
+      <p><strong>YukTech, SL</strong> es una empresa líder en <strong>consultoría tecnológica</strong> y <strong>formación en nuevas tecnologías</strong>. Fundada por Dolores y Juan, integra la responsabilidad social desde su creación mediante:</p>
+      <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+        <li>Donaciones a causas sociales</li>
+        <li>Políticas de diversidad y conciliación</li>
+        <li>Inversión en innovación y calidad (ISO)</li>
+        <li>Colaboración con empresas del polígono tecnológico</li>
+      </ul>
+    </div>
+
+    <!-- Tarea 1 -->
+    <div class="section">
+      <h2>Tarea 1 – ODS beneficiados por acciones actuales</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ODS</th>
+            <th>Acciones de YukTech, SL</th>
+            <th>Impacto</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="ODS"><span class="ods-icon" style="background:#E5243B">3</span> Salud y bienestar</td>
+            <td data-label="Acciones">Gimnasio, sala de lactancia, zonas de descanso, ergonomía y limpieza</td>
+            <td data-label="Impacto">Mejora salud física y mental de empleados</td>
+          </tr>
+          <tr>
+            <td data-label="ODS"><span class="ods-icon" style="background:#DDA63A">4</span> Educación de calidad</td>
+            <td data-label="Acciones">Formación continua en tecnología + donaciones educativas</td>
+            <td data-label="Impacto">Aprendizaje permanente y empleabilidad</td>
+          </tr>
+          <tr>
+            <td data-label="ODS"><span class="ods-icon" style="background:#FC6A5C">5</span> Igualdad de género</td>
+            <td data-label="Acciones">Conciliación, flexibilidad horaria, diversidad</td>
+            <td data-label="Impacto">Retención e incorporación de mujeres</td>
+          </tr>
+          <tr>
+            <td data-label="ODS"><span class="ods-icon" style="background:#1CABE2">8</span> Trabajo decente</td>
+            <td data-label="Acciones">Ambiente saludable, atracción de talento, donaciones contra desempleo</td>
+            <td data-label="Impacto">Empleo de calidad y economía local</td>
+          </tr>
+          <tr>
+            <td data-label="ODS"><span class="ods-icon" style="background:#F2A72E">9</span> Innovación e infraestructura</td>
+            <td data-label="Acciones">I+D+i, certificaciones ISO, mejoras en procesos</td>
+            <td data-label="Impacto">Innovación tecnológica sostenible</td>
+          </tr>
+          <tr>
+            <td data-label="ODS"><span class="ods-icon" style="background:#C41E3A">10</span> Reducción desigualdades</td>
+            <td data-label="Acciones">Donaciones a inclusión, políticas de diversidad</td>
+            <td data-label="Impacto">Equidad en acceso al empleo</td>
+          </tr>
+          <tr>
+            <td data-label="ODS"><span class="ods-icon" style="background:#0A97D9">17</span> Alianzas</td>
+            <td data-label="Acciones">Colaboración con empresas del polígono</td>
+            <td data-label="Impacto">Mayor impacto mediante redes</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="badge">7 ODS impactados positivamente</div>
+    </div>
+
+    <!-- Tarea 2 -->
+    <div class="section">
+      <h2>Tarea 2 – Nuevas acciones propuestas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ODS</th>
+            <th>Nueva acción</th>
+            <th>Implementación</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="ODS"><span class="ods-icon" style="background:#FBC412">7</span> Energía limpia</td>
+            <td data-label="Acción">Paneles solares + flota eléctrica</td>
+            <td data-label="Implementación">Auditoría + proveedor renovable</td>
+          </tr>
+          <tr>
+            <td data-label="ODS"><span class="ods-icon" style="background:#F26A21">11</span> Ciudades sostenibles</td>
+            <td data-label="Acción">Mentoría a startups locales</td>
+            <td data-label="Implementación">Coworking gratuito 1 día/semana</td>
+          </tr>
+          <tr>
+            <td data-label="ODS"><span class="ods-icon" style="background:#CF8D2E">12</span> Consumo responsable</td>
+            <td data-label="Acción">Reacondicionar y donar equipos</td>
+            <td data-label="Implementación">Convenio con ONG de reciclaje</td>
+          </tr>
+          <tr>
+            <td data-label="ODS"><span class="ods-icon" style="background:#3F7D40">13</span> Acción por el clima</td>
+            <td data-label="Acción">Compensar huella de carbono</td>
+            <td data-label="Implementación">Certificación + reforestación</td>
+          </tr>
+          <tr>
+            <td data-label="ODS"><span class="ods-icon" style="background:#DDA63A">4</span> Educación</td>
+            <td data-label="Acción">Becas digitales para mujeres y vulnerables</td>
+            <td data-label="Implementación">10 becas/año en programación</td>
+          </tr>
+          <tr>
+            <td data-label="ODS"><span class="ods-icon" style="background:#0F5257">16</span> Instituciones sólidas</td>
+            <td data-label="Acción">Informe de transparencia anual</td>
+            <td data-label="Implementación">Web pública + auditoría externa</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Conclusión -->
+    <div class="section conclusion">
+      <h2>Conclusión</h2>
+      <p><strong>YukTech, SL ya contribuye a 7 ODS</strong> con un modelo responsable y sostenible.</p>
+      <p>Con <strong>6 nuevas acciones estratégicas</strong>, puede liderar la Agenda 2030 en el sector tecnológico, generando <strong>valor compartido</strong> para empleados, clientes, comunidad y planeta.</p>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>Referencias: <a href="https://sdgs.un.org/goals" style="color:#34a853">Agenda 2030 – ONU</a> | 
+    <a href="https://www.iso.org" style="color:#34a853">ISO</a> | Caso práctico – Ignacio Salazar Ferrero</p>
+    <p>&copy; 2025 [Tu nombre] – Entrega formato WEB</p>
+  </footer>
+
+</body>
+</html>
